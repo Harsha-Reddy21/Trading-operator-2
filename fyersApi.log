@@ -1,0 +1,1 @@
+{"level":"ERROR","location":"[get_call:178] fyersModel","message":{"API":"/history","Error":{"code":-16,"message":"Could not authenticate the user","s":"error"}},"timestamp":"2026-11-07 13:52:46,443+0530","service":"FyersAPI","taskName":"Task-75"}
