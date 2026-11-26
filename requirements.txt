@@ -1,14 +1,6 @@
 
-Pillow
 requests
-ipywidgets
-notebook
-pandas
 pyotp
-mplfinance
 NorenRestApi-0.0.30-py2.py3-none-any.whl
 streamlit==1.37.0
 python-dotenv
-pandas
-py_vollib
-fyers-apiv3
