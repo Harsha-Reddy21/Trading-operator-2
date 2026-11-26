@@ -45,7 +45,7 @@ if not super_token.strip():
     st.info("Enter your Shoonya supertoken to continue.")
     st.stop()
 
-expiry_date = st.date_input("Option expiry date", value=datetime(2026, 11, 17).date())
+expiry_date = st.date_input("Option expiry date", value=datetime(2026, 12, 01).date())
 api = shoonya_login(super_token)
 print('api', api)
 k = 0
