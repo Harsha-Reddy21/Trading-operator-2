@@ -79,7 +79,6 @@ def get_option_token(api,script):
 
 
 def get_option_data(api,i,option,number,expiry_date):
-    expiry = expiry_date.strftime('%d%b').upper()
     if option=='PE':
         number=number+(i*50)
         script=expiry+' NIFTY '+str(number) +' PE'
