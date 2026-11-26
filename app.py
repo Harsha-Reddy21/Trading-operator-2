@@ -41,11 +41,12 @@ st.title("Main Page")
 st.write("Here are the results:")
 
 super_token = st.text_input("Enter your Shoonya supertoken", type="password")
+expiry_date = st.text_input("Option expiry date")
 if not super_token.strip():
     st.info("Enter your Shoonya supertoken to continue.")
     st.stop()
 
-expiry_date = st.date_input("Option expiry date", value=datetime(2026, 12, 01).date())
+
 api = shoonya_login(super_token)
 print('api', api)
 k = 0
